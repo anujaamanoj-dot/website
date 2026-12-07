@@ -313,3 +313,7 @@ ul{list-style:none}
   .project__images .c2,.project__images .m2{width:85%}
   .nav--inner{justify-content:flex-start}
 }
+
+@media (min-width:1025px) and (min-aspect-ratio:16/9){
+  .stage--about,.stage--contact{width:100%}
+}
