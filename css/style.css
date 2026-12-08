@@ -315,5 +315,8 @@ ul{list-style:none}
 }
 
 @media (min-width:1025px) and (min-aspect-ratio:16/9){
-  .stage--about,.stage--contact{width:100%}
+  .stage--about,.stage--contact{
+    width:min(100%,calc(100vh * 1280 / 832));
+    margin-left:0;margin-right:auto;
+  }
 }
